@@ -1,0 +1,5 @@
+node_modules/
+.env
+traffic_log.ndjson
+*.log
+.DS_Store
